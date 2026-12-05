@@ -21,9 +21,5 @@ Repeating steps 1–4 shrinks the image by any number of pixels.
 C, dynamic memory allocation, dynamic programming. Image I/O helpers
 (`create_img`, `get_pixel`, `set_pixel`) were provided as course starter code.
 
-## Example
-| Original | After removing [N] seams |
-|---|---|
-| ![](original.png) | ![](carved.png) |
 
 Course project, [ESC190], University of Toronto.
